@@ -1,0 +1,7 @@
+,MCC,Exactitud equilibrada,F1,AUC,Nº variables
+Algoritmo genético mejorado,0.507,0.787,0.818,0.867,45
+PCA,0.495,0.782,0.798,0.899,45
+Información mutua,0.304,0.674,0.715,0.788,45
+Selección al azar (media de 30),0.38,0.717,0.744,0.819,45
+Azar entre las no redundantes (media de 30),0.424,0.742,0.754,0.84,45
+Todas (752),0.556,0.813,0.839,0.899,752

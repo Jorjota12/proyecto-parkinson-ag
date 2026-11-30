@@ -1,0 +1,5 @@
+,En el dataset (%),"Elegidas por el algoritmo, media (%)",Mín (%),Máx (%)
+TQWT,57.4,54.2,46.1,60.7
+Wavelet,21.3,21.4,16.7,25.0
+MFCC,11.2,12.8,10.0,16.5
+Otras,10.1,11.6,8.8,17.1
